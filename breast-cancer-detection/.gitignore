@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model weights
+*.h5
+*.pkl
+*.pb
+models/saved_model/
+
+# Data
+data/raw/
+data/processed/
+
+# Results
+results/plots/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
